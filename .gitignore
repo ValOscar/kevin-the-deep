@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Chainlit
+.chainlit/
+chainlit.db
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
